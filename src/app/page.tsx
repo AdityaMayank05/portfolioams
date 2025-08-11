@@ -19,7 +19,6 @@ export default function Home() {
         <div id="projects"><Projects /></div>
         <div id="timeline"><Timeline /></div>
         <div id="contact"><Contact /></div>
-        <ResumeDownload />
       </main>
       <ScrollToTop />
     </>

@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion'
 import Image from 'next/image'
+import ResumeDownload from '@/components/ResumeDownload'
 
 export default function Hero() {
   return (
@@ -45,6 +46,7 @@ export default function Hero() {
       >
         Developer 
       </motion.p>
+      <ResumeDownload />
     </section>
   )
 }
